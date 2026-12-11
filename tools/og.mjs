@@ -50,7 +50,16 @@ const shield = Array.from({ length: 14 }, (_, i) => {
 }).join('')
 const attacks = `${shield}<text x="1015" y="530" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#9a988f">attack refused · control admitted</text>`
 
+// longest write wait: 16.17 s as shipped vs 0.004 s rewritten
+const waits = `${bar(960, 300, '#d95926', '16.2 s')}${bar(1030, 3, '#3987e5', '4 ms')}<text x="1023" y="560" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#9a988f">longest write wait</text>`
+
 const cards = {
+  'lock-timeout-did-not-help': card({
+    eyebrow: 'WRITING · POSTGRES',
+    lines: ['My migration had a', 'lock_timeout. It still', 'blocked writes for 16 s.'],
+    foot: 'Ilya Nesterenok · kage7047.github.io',
+    chart: waits,
+  }),
   'kyverno-fails-open': card({
     eyebrow: 'WRITING · KUBERNETES SECURITY',
     lines: ['My admission policy said', 'Fail. Kyverno let', 'everything in.'],

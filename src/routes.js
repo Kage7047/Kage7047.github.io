@@ -7,6 +7,15 @@ export const SITE = {
 
 export const POSTS = [
   {
+    slug: 'lock-timeout-did-not-help',
+    path: '/writing/lock-timeout-did-not-help/',
+    title: 'My migration had a lock_timeout. It still blocked writes for 16 seconds.',
+    dek: 'I measured a migration I had already shipped in NudgeLink: one transaction, a column, a foreign key and an index on the busiest table. Why the timeout did not help, and the rewrite that took the longest wait to 4 ms.',
+    date: '2026-12-11',
+    tags: ['Postgres', 'migrations', 'reliability'],
+    image: '/og/lock-timeout-did-not-help.png',
+  },
+  {
     slug: 'kyverno-fails-open',
     path: '/writing/kyverno-fails-open/',
     title: 'My admission policy said Fail. Kyverno let everything in.',
