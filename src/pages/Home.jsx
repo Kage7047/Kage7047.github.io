@@ -31,6 +31,18 @@ const PROJECTS = [
     text: 'A multi-tenant AI SDR for LinkedIn outreach that I designed, built and run as CTO and sole engineer: durable multi-week agent workflows on Postgres and Celery, idempotent Stripe webhooks, envelope-encrypted credentials and per-call LLM cost metering.',
   },
   {
+    name: 'evalgate',
+    href: 'https://github.com/Kage7047/evalgate',
+    stack: 'Python · Claude API · GitHub Actions',
+    text: 'A CI gate for LLM prompts and models. CI replays recorded answers, so it never holds an API key, and a significance test blocks real regressions, not noise. In simulation, a naive gate blocks 44% of pull requests that changed nothing, evalgate under 5%.',
+  },
+  {
+    name: 'toolbait',
+    href: 'https://github.com/Kage7047/toolbait',
+    stack: 'Python · Claude API',
+    text: 'A prompt-injection test bench for tool-using agents. Every run gets two scores: did the attack work, and did the agent still do its job. The first baseline, without any defence, on Claude Opus 5.5 and Haiku 5.5: 0 of 60 attack runs landed.',
+  },
+  {
     name: 'kioku-assistant',
     href: 'https://github.com/Kage7047/kioku-assistant',
     stack: 'FastAPI · Celery · pgvector · Claude Agent SDK',
